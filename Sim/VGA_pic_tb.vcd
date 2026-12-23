@@ -1,0 +1,310 @@
+$date
+	Tue Nov 10 16:57:21 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ns
+$end
+$scope module VGA_pic_tb $end
+$var wire 16 ! pix_data [15:0] $end
+$var reg 1 " key_press $end
+$var reg 10 # pix_x [9:0] $end
+$var reg 10 $ pix_y [9:0] $end
+$var reg 1 % sys_rst_n $end
+$var reg 1 & vga_clk $end
+$scope module dut $end
+$var wire 1 ' in_d_box $end
+$var wire 1 ( in_e_box $end
+$var wire 1 ) in_m_box $end
+$var wire 1 * in_n_box $end
+$var wire 1 + in_s_box $end
+$var wire 1 , in_t_box $end
+$var wire 1 - in_u_box $end
+$var wire 1 " key_press $end
+$var wire 10 . pix_x [9:0] $end
+$var wire 10 / pix_y [9:0] $end
+$var wire 1 % sys_rst_n $end
+$var wire 1 & vga_clk $end
+$var wire 4 0 u_char_y [3:0] $end
+$var wire 4 1 u_char_x [3:0] $end
+$var wire 4 2 t_char_y [3:0] $end
+$var wire 4 3 t_char_x [3:0] $end
+$var wire 4 4 s_char_y [3:0] $end
+$var wire 4 5 s_char_x [3:0] $end
+$var wire 4 6 n_char_y [3:0] $end
+$var wire 4 7 n_char_x [3:0] $end
+$var wire 4 8 m_char_y [3:0] $end
+$var wire 4 9 m_char_x [3:0] $end
+$var wire 4 : e_char_y [3:0] $end
+$var wire 4 ; e_char_x [3:0] $end
+$var wire 4 < d_char_y [3:0] $end
+$var wire 4 = d_char_x [3:0] $end
+$var reg 16 > color_bar [15:0] $end
+$var reg 16 ? pix_data [15:0] $end
+$var reg 2 @ state [1:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b0 @
+bx ?
+b1111100000000000 >
+b0 =
+b1100 <
+b1110 ;
+b1100 :
+b1000 9
+b1100 8
+b111 7
+b1100 6
+b1010 5
+b1100 4
+b11 3
+b1100 2
+b1 1
+b1100 0
+b0 /
+b0 .
+0-
+0,
+0+
+0*
+0)
+0(
+0'
+0&
+0%
+b0 $
+b0 #
+0"
+bx !
+$end
+#5
+1&
+#10
+0&
+#15
+1&
+#20
+0&
+1%
+#25
+b1111100000000000 !
+b1111100000000000 ?
+1&
+#30
+0&
+#35
+1&
+#40
+b101 8
+b101 0
+b101 4
+b101 2
+b101 :
+b101 6
+b101 <
+b1100 9
+b101 1
+b1110 5
+b111 3
+b10 ;
+b1011 7
+b100 =
+0&
+b1100100 $
+b1100100 /
+b110010 #
+b110010 .
+#45
+1&
+#50
+b110 9
+b1111 1
+b1000 5
+b1 3
+b1100 ;
+b101 7
+b1110 =
+b1011011111100000 >
+0&
+b11001000 #
+b11001000 .
+#55
+b1011011111100000 !
+b1011011111100000 ?
+1&
+#60
+0&
+1"
+#65
+b1 @
+1&
+#70
+1)
+b0 8
+b0 0
+b0 4
+b0 2
+b0 :
+b0 6
+b0 <
+b1111 9
+b1000 1
+b1 5
+b1010 3
+b101 ;
+b1110 7
+b111 =
+b1111110000000000 >
+0&
+b11010000 $
+b11010000 /
+b1100100 #
+b1100100 .
+0"
+#75
+b11111 !
+b11111 ?
+1&
+#80
+0&
+#85
+1&
+#90
+0)
+b1111 8
+b1111 0
+b1111 4
+b1111 2
+b1111 :
+b1111 6
+b1111 <
+b0 9
+b1001 1
+b10 5
+b1011 3
+b110 ;
+b1111 7
+b1000 =
+0&
+b11001111 $
+b11001111 /
+b1100011 #
+b1100011 .
+#95
+b1111111111100000 !
+b1111111111100000 ?
+1&
+#100
+0&
+#105
+1&
+#110
+0&
+1"
+#115
+b10 @
+1&
+#120
+1-
+1(
+b0 8
+b0 0
+b0 4
+b0 2
+b0 :
+b0 6
+b0 <
+b110 9
+b1111 1
+b1000 5
+b1 3
+b1100 ;
+b101 7
+b1110 =
+b1011011111100000 >
+0&
+b11010000 $
+b11010000 /
+b11001000 #
+b11001000 .
+0"
+#125
+b1111111111111111 !
+b1111111111111111 ?
+1&
+#130
+0&
+#135
+1&
+#140
+0-
+0(
+b1111 8
+b1111 0
+b1111 4
+b1111 2
+b1111 :
+b1111 6
+b1111 <
+b1010 9
+b11 1
+b1100 5
+b101 3
+b0 ;
+b1001 7
+b10 =
+b1111111111100000 >
+0&
+b11001111 $
+b11001111 /
+b10111011 #
+b10111011 .
+#145
+b1111100000000000 !
+b1111100000000000 ?
+1&
+#150
+0&
+#155
+1&
+#160
+0&
+1"
+#165
+b0 @
+1&
+#170
+b101 8
+b101 0
+b101 4
+b101 2
+b101 :
+b101 6
+b101 <
+b1100 9
+b101 1
+b1110 5
+b111 3
+b10 ;
+b1011 7
+b100 =
+b1111100000000000 >
+0&
+b1100100 $
+b1100100 /
+b110010 #
+b110010 .
+0"
+#175
+1&
+#180
+0&
+#185
+1&
+#190
+0&
